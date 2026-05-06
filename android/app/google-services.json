@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118432331126",
+    "project_id": "pitchbook-46d17",
+    "storage_bucket": "pitchbook-46d17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118432331126:android:a0bf883f904b3855543657",
+        "android_client_info": {
+          "package_name": "com.hadir.pitchbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0HEcM3PIGTOpp5J9BmvNnrw4jnwzcbio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
